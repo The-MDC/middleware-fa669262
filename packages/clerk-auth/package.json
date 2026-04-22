@@ -43,14 +43,14 @@
   "homepage": "https://github.com/honojs/middleware",
   "dependencies": {
     "@clerk/backend": "^2.29.2",
-    "@clerk/shared": "^3.42.0"
+    "@clerk/shared": "^3.47.4"
   },
   "peerDependencies": {
     "hono": ">=3.0.0"
   },
   "devDependencies": {
     "@types/react": "^19",
-    "hono": "^4.11.5",
+    "hono": "^4.12.14",
     "react": "^19.2.4",
     "tsdown": "^0.15.9",
     "typescript": "^5.9.3",

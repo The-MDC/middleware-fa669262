@@ -45,7 +45,7 @@
     "typebox": "^1.1.5"
   },
   "devDependencies": {
-    "hono": "^4.11.5",
+    "hono": "^4.12.14",
     "tsdown": "^0.15.9",
     "typebox": "^1.1.5",
     "typescript": "^5.9.3",

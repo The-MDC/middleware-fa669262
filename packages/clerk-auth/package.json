@@ -42,19 +42,19 @@
   },
   "homepage": "https://github.com/honojs/middleware",
   "dependencies": {
-    "@clerk/backend": "^2.29.2",
-    "@clerk/shared": "^3.42.0"
+    "@clerk/backend": "^3.7.0",
+    "@clerk/shared": "^3.47.5"
   },
   "peerDependencies": {
     "hono": ">=3.0.0"
   },
   "devDependencies": {
     "@types/react": "^19",
-    "hono": "^4.11.5",
+    "hono": "^4.12.21",
     "react": "^19.2.4",
     "tsdown": "^0.15.9",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.0-beta.1"
+    "vitest": "^4.1.0"
   },
   "engines": {
     "node": ">=16.x.x"

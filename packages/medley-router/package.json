@@ -45,10 +45,10 @@
     "hono": ">=3.8.0"
   },
   "devDependencies": {
-    "hono": "^4.11.5",
+    "hono": "^4.12.21",
     "tsdown": "^0.15.9",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.0-beta.1"
+    "vitest": "^4.1.0"
   },
   "dependencies": {
     "@medley/router": "^0.2.1"

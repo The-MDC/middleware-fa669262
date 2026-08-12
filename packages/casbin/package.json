@@ -58,9 +58,9 @@
   "devDependencies": {
     "@types/node": "^25.2.3",
     "casbin": "^5.48.0",
-    "hono": "^4.11.5",
+    "hono": "^4.12.34",
     "tsdown": "^0.15.9",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.0-beta.1"
+    "vitest": "^4.1.0"
   }
 }

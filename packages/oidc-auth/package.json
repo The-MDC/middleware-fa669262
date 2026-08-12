@@ -45,11 +45,11 @@
   },
   "devDependencies": {
     "@types/jsonwebtoken": "^9.0.10",
-    "hono": "^4.11.5",
+    "hono": "^4.12.34",
     "jsonwebtoken": "^9.0.3",
     "tsdown": "^0.15.9",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.0-beta.1"
+    "vitest": "^4.1.0"
   },
   "dependencies": {
     "oauth4webapi": "^2.6.0"
